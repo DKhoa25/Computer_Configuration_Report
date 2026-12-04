@@ -49,7 +49,6 @@ set "GMAIL_USER=your_email@gmail.com"
 set "GMAIL_APP_PASSWORD=abcd efgh ijkl mnop"
 set "MAIL_TO=your_email@gmail.com"
 
-<div align="center">
 ### Bước 2: Chạy Tool
 
 Nhấp đúp chuột vào infor.bat -> Chọn Yes khi Windows hỏi quyền Admin.
@@ -86,4 +85,4 @@ https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&
 ### 📄 Bản Quyền (Copyright):
 © 2026 Khoa Phan (DKhoa78). All rights reserved.
 Dự án được phân phối dưới giấy phép MIT License. Xem file LICENSE để biết thêm chi tiết.
-Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.</div>
+Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.
