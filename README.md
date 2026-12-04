@@ -70,7 +70,7 @@ Chờ khoảng 10 – 15 giây để hệ thống quét dữ liệu. Mở Telegr
 Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một ly cà phê, bạn có thể ủng hộ qua các kênh dưới đây:
 
 ### 💡 Hướng dẫn tùy chỉnh:
-1. **Số tài khoản Donate (MoMo / Ngân hàng):**  
+1. **Số tài khoản Donate (Ngân hàng):**  
    <br>
    <img width="220" alt="Mã QR Donate" src="https://github.com/user-attachments/assets/e185e4f4-5a3d-4cf1-aff7-491c049d78cc" />
 
