@@ -53,40 +53,37 @@ set "MAIL_TO=your_email@gmail.com"
 ### Bước 2: Khởi chạy công cụ
 Nhấp đúp chuột vào file `infor.bat` ➔ Chọn **Yes** khi hộp thoại Windows UAC yêu cầu quyền **Administrator**.
 
-### Bước 3: Nhận báo cáo
-Chờ khoảng **10 – 15 giây** để hệ thống quét dữ liệu. Mở **Telegram** hoặc **Gmail** để tải và xem file báo cáo `.html`.
+🚀 Bước 2: Khởi chạy công cụ
 
----
+Nhấp đúp chuột vào file infor.bat ➔ Chọn Yes khi hộp thoại Windows UAC yêu cầu quyền Administrator.
+📨 Bước 3: Nhận báo cáo
 
-## ⚠️ Lưu Ý Quan Trọng
-- **Cơ chế tự động xóa:** Hai file `infor.bat` và `report.ps1` sẽ tự động xóa khỏi máy sau khi gửi báo cáo thành công để đảm bảo bảo mật thông tin cấu hình. Nếu muốn sử dụng lại, bạn cần tải lại bộ file này.
-- **Cảnh báo Windows Defender:** Trình diệt virus có thể nhận diện nhầm (*False Positive*) do hành vi đọc thông tin hệ thống và tự xóa file. Vui lòng chọn **Allow on device** nếu bị chặn.
-- **Quyền truy cập vị trí:** Để lấy được tọa độ GPS chính xác, hãy đảm bảo bạn đã bật tính năng định vị tại: `Settings > Privacy & security > Location`.
+Chờ khoảng 10 – 15 giây để hệ thống quét dữ liệu. Mở Telegram hoặc Gmail để tải và xem file báo cáo .html.
+⚠️ Lưu Ý Quan Trọng
 
----
+    Cơ chế tự động xóa: Hai file infor.bat và report.ps1 sẽ tự động xóa khỏi máy sau khi gửi báo cáo thành công để đảm bảo bảo mật thông tin cấu hình. Nếu muốn sử dụng lại, bạn cần tải lại bộ file này.
 
-## ☕ Ủng Hộ Tác Giả (Donate)
+    Cảnh báo Windows Defender: Trình diệt virus có thể nhận diện nhầm (False Positive) do hành vi đọc thông tin hệ thống và tự xóa file. Vui lòng chọn Allow on device nếu bị chặn.
+
+    Quyền truy cập vị trí: Để lấy được tọa độ GPS chính xác, hãy đảm bảo bạn đã bật tính năng định vị tại: Settings > Privacy & security > Location.
+
+☕ Ủng Hộ Tác Giả (Donate)
+
 Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một ly cà phê, bạn có thể ủng hộ qua các kênh dưới đây:
 
-<div align="left">
+    (Bạn có thể quét trực tiếp mã QR MoMo / Ngân hàng trong mục Wiki hoặc Releases của dự án).
 
-![MoMo](https://img.shields.io/badge/MoMo-0933666682-a50064?style=for-the-badge&logo=momo&logoColor=white)
-![Techcombank](https://img.shields.io/badge/Techcombank-0933666682-0066cc?style=for-the-badge&logo=bank&logoColor=white)
-[![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&logoColor=white)](#)
+📬 Liên Hệ & Bản Quyền
+👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
 
-</div>
+    Telegram: @DKhoa78 (Hỗ trợ & Báo lỗi)
 
-> *(Bạn có thể quét trực tiếp mã QR MoMo / Ngân hàng trong mục **Wiki** hoặc **Releases** của dự án).*
+    Email: dkhoa3878@gmail.com
 
----
+    GitHub: @DKhoa25
 
-## 📬 Liên Hệ & Bản Quyền
+📄 Bản Quyền (Copyright)
 
-### 👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
-- **Telegram:** [@DKhoa78](https://t.me/DKhoa78) *(Hỗ trợ & Báo lỗi)*
-- **Email:** `dkhoa3878@gmail.com`
-- **GitHub:** [@DKhoa25](https://github.com/DKhoa25)
+© 2026 Khoa Phan (DKhoa78). All rights reserved.
 
-### 📄 Bản Quyền (Copyright)
-© 2026 **Khoa Phan (DKhoa78)**. All rights reserved.  
-Dự án được phân phối dưới giấy phép **MIT License**. Xem chi tiết tại file `LICENSE`.
+Dự án được phân phối dưới giấy phép MIT License. Xem chi tiết tại file LICENSE.
