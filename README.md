@@ -24,7 +24,7 @@
 - 🌐 **Mạng & WiFi:** Liệt kê các adapter mạng đang bật (IPv4, Gateway, MAC) cùng tên (SSID) và mật khẩu WiFi hiện tại.
 - 📍 **Vị trí:** Thu thập tọa độ qua Windows Location Service hoặc IP Geolocation (kèm liên kết mở trực tiếp trên Google Maps).
 - 📦 **Phần mềm:** Quét toàn bộ danh sách ứng dụng đã cài đặt từ Registry (tên, phiên bản, nhà phát triển, ngày cài) kèm ô tìm kiếm lọc nhanh.
-- 📄 **Xuất Báo Cáo HTML Nội Bộ:** Tạo file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` lưu trực tiếp trên **Desktop** (không gửi qua Telegram hay Gmail, không xuất file `.txt`).
+- 📄 **Xuất Báo Cáo HTML Nội Bộ:** Tạo file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` lưu trực tiếp trên **Desktop**
 - 🛡️ **Tự Động Hóa & Dọn Dẹp:** Tự động nâng quyền Administrator, kích hoạt dịch vụ Location nếu đang tắt, chạy ẩn và tự xóa `infor.bat` cùng `report.ps1` sau khi hoàn tất].
 
 ---
