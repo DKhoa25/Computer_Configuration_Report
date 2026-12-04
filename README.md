@@ -4,7 +4,7 @@
 
 > **Công cụ tự động thu thập cấu hình máy tính (Hardware, Software, WiFi, Location) và xuất ra file HTML, gửi trực tiếp qua Telegram & Gmail.**
 
-[![Xem Hướng Dẫn Chi Tiết](https://img.shields.io/badge/📖_Xem_Hướng_Dẫn_Chi_Tiết_(HTML)-2563eb?style=for-the-badge&logo=github)](https://DKhoa25.github.io/Tên-Repo-Của-Bạn/)
+[![Xem Hướng Dẫn Chi Tiết](https://img.shields.io/badge/📖_Xem_Hướng_Dẫn_Chi_Tiết_(HTML)-2563eb?style=for-the-badge&logo=github)](https://DKhoa25.github.io/Computer_Configuration_Report/)
 [![Author](https://img.shields.io/badge/Author-Khoa%20Phan%20(DKhoa78)-blue?style=flat-square)](https://t.me/DKhoa78)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows)](https://microsoft.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](#)
@@ -28,7 +28,7 @@
 
 ---
 
-## 📂 Cấu trúc File
+## 📂 Cấu Trúc File
 Bạn cần đặt **2 file** này vào cùng một thư mục:
 1. `infor.bat` - File khởi chạy chính.
 2. `report.ps1` - File xử lý dữ liệu và tạo HTML.
@@ -37,7 +37,8 @@ Bạn cần đặt **2 file** này vào cùng một thư mục:
 
 ## ⚙️ Hướng Dẫn Cài Đặt Nhanh
 
-**Bước 1:** Mở file `infor.bat` bằng Notepad, điền thông tin Token/Email của bạn vào phần đầu:
+### Bước 1: Cấu hình thông tin
+Mở file `infor.bat` bằng Notepad, điền thông tin Token/Email của bạn vào phần đầu:
 ```bat
 rem --- Telegram Bot ---
 set "TG_BOT_TOKEN=your_bot_token_here"
@@ -47,8 +48,14 @@ rem --- Gmail (Tùy chọn) ---
 set "GMAIL_USER=your_email@gmail.com"
 set "GMAIL_APP_PASSWORD=abcd efgh ijkl mnop"
 set "MAIL_TO=your_email@gmail.com"
-Bước 2: Nhấp đúp chuột vào infor.bat -> Chọn Yes khi Windows hỏi quyền Admin.
-Bước 3: Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.
+
+<div align="center">
+Bước 2: Chạy Tool
+
+Nhấp đúp chuột vào infor.bat -> Chọn Yes khi Windows hỏi quyền Admin.
+Bước 3: Nhận Báo Cáo
+
+Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.
 ⚠️ Lưu Ý Quan Trọng
 
     Tự động xóa: File infor.bat và report.ps1 sẽ tự xóa sau khi chạy xong để bảo mật. Nếu muốn chạy lại, bạn cần tải lại 2 file này.
@@ -79,3 +86,4 @@ https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&
 📄 Bản Quyền (Copyright):
 © 2026 Khoa Phan (DKhoa78). All rights reserved.
 Dự án được phân phối dưới giấy phép MIT License. Xem file LICENSE để biết thêm chi tiết.
+Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.</div>
