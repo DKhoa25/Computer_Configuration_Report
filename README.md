@@ -67,16 +67,14 @@ Chờ khoảng 10 – 15 giây để hệ thống quét dữ liệu. Mở Telegr
     Quyền truy cập vị trí: Để lấy được tọa độ GPS chính xác, hãy đảm bảo bạn đã bật tính năng định vị tại: Settings > Privacy & security > Location.
 
 ☕ Ủng Hộ Tác Giả (Donate)
-
 Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một ly cà phê, bạn có thể ủng hộ qua các kênh dưới đây:
 
-    
----
-
 ### 💡 Hướng dẫn tùy chỉnh:
-1. **Số tài khoản Donate:**
-Mã QR <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/90052e00-b22f-49e9-bca4-7ad6dfd06b9b" />
-2. **PayPal:** paypal.me/DKhoa78
+1. **Số tài khoản Donate (MoMo / Ngân hàng):**  
+   <br>
+   <img width="220" alt="Mã QR Donate" src="https://github.com/user-attachments/assets/e185e4f4-5a3d-4cf1-aff7-491c049d78cc" />
+
+2. **PayPal:** [paypal.me/DKhoa78](https://paypal.me/DKhoa78)
 
 📬 Liên Hệ & Bản Quyền
 👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
