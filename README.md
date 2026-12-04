@@ -70,7 +70,13 @@ Chờ khoảng 10 – 15 giây để hệ thống quét dữ liệu. Mở Telegr
 
 Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một ly cà phê, bạn có thể ủng hộ qua các kênh dưới đây:
 
-    (Bạn có thể quét trực tiếp mã QR MoMo / Ngân hàng trong mục Wiki hoặc Releases của dự án).
+    
+---
+
+### 💡 Hướng dẫn tùy chỉnh:
+1. **Số tài khoản Donate:**
+Mã QR <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/90052e00-b22f-49e9-bca4-7ad6dfd06b9b" />
+2. **PayPal:** paypal.me/DKhoa78
 
 📬 Liên Hệ & Bản Quyền
 👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
