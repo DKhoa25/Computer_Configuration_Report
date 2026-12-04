@@ -20,19 +20,19 @@
 ---
 
 ## ✨ Tính Năng Nổi Bật
-- 🖥️ **Phần cứng:** Lấy thông tin CPU, RAM (tổng dung lượng và chi tiết từng khe), ổ cứng (phân vùng kèm thanh % dung lượng đã dùng), GPU, nhà sản xuất, số Serial và phiên bản BIOS[cite: 6].
-- 🌐 **Mạng & WiFi:** Liệt kê các adapter mạng đang bật (IPv4, Gateway, MAC) cùng tên (SSID) và mật khẩu WiFi hiện tại[cite: 6].
-- 📍 **Vị trí:** Thu thập tọa độ qua Windows Location Service hoặc IP Geolocation (kèm liên kết mở trực tiếp trên Google Maps)[cite: 6].
-- 📦 **Phần mềm:** Quét toàn bộ danh sách ứng dụng đã cài đặt từ Registry (tên, phiên bản, nhà phát triển, ngày cài) kèm ô tìm kiếm lọc nhanh[cite: 6].
-- 📄 **Xuất Báo Cáo HTML Nội Bộ:** Tạo file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` lưu trực tiếp trên **Desktop** (không gửi qua Telegram hay Gmail, không xuất file `.txt`)[cite: 6, 8].
-- 🛡️ **Tự Động Hóa & Dọn Dẹp:** Tự động nâng quyền Administrator, kích hoạt dịch vụ Location nếu đang tắt, chạy ẩn và tự xóa `infor.bat` cùng `report.ps1` sau khi hoàn tất[cite: 7, 8].
+- 🖥️ **Phần cứng:** Lấy thông tin CPU, RAM (tổng dung lượng và chi tiết từng khe), ổ cứng (phân vùng kèm thanh % dung lượng đã dùng), GPU, nhà sản xuất, số Serial và phiên bản BIOS.
+- 🌐 **Mạng & WiFi:** Liệt kê các adapter mạng đang bật (IPv4, Gateway, MAC) cùng tên (SSID) và mật khẩu WiFi hiện tại.
+- 📍 **Vị trí:** Thu thập tọa độ qua Windows Location Service hoặc IP Geolocation (kèm liên kết mở trực tiếp trên Google Maps).
+- 📦 **Phần mềm:** Quét toàn bộ danh sách ứng dụng đã cài đặt từ Registry (tên, phiên bản, nhà phát triển, ngày cài) kèm ô tìm kiếm lọc nhanh.
+- 📄 **Xuất Báo Cáo HTML Nội Bộ:** Tạo file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` lưu trực tiếp trên **Desktop** (không gửi qua Telegram hay Gmail, không xuất file `.txt`).
+- 🛡️ **Tự Động Hóa & Dọn Dẹp:** Tự động nâng quyền Administrator, kích hoạt dịch vụ Location nếu đang tắt, chạy ẩn và tự xóa `infor.bat` cùng `report.ps1` sau khi hoàn tất].
 
 ---
 
 ## 📂 Cấu Trúc Thư Mục
 Bạn cần đặt **2 file** sau vào cùng một thư mục trước khi chạy:
-1. `infor.bat` — File khởi chạy chính: tự xin quyền Admin, bật dịch vụ vị trí, gọi `report.ps1` xuất báo cáo ra Desktop và tự xóa file nguồn sau khi chạy[cite: 7, 8].
-2. `report.ps1` — Script PowerShell thu thập dữ liệu hệ thống và xuất file báo cáo `.html`[cite: 6, 8].
+1. `infor.bat` — File khởi chạy chính: tự xin quyền Admin, bật dịch vụ vị trí, gọi `report.ps1` xuất báo cáo ra Desktop và tự xóa file nguồn sau khi chạy.
+2. `report.ps1` — Script PowerShell thu thập dữ liệu hệ thống và xuất file báo cáo `.html`.
 
 ---
 
@@ -42,17 +42,17 @@ Bạn cần đặt **2 file** sau vào cùng một thư mục trước khi chạ
 Giải nén và đặt cả **2 file** `infor.bat` và `report.ps1` nằm **cùng một thư mục**. Công cụ chạy trực tiếp trên máy và không cần cấu hình Bot Token hay Gmail.
 
 ### Bước 2: Khởi chạy công cụ
-Nhấp đúp chuột vào file `infor.bat` ➔ Chọn **Yes** khi hộp thoại Windows UAC yêu cầu quyền Administrator[cite: 7, 8].
+Nhấp đúp chuột vào file `infor.bat` ➔ Chọn **Yes** khi hộp thoại Windows UAC yêu cầu quyền Administrator.
 
 ### Bước 3: Nhận và xem báo cáo
-Chờ khoảng **5 – 15 giây** để hệ thống quét dữ liệu. Sau đó mở **Desktop** và mở file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` bằng trình duyệt web bất kỳ để xem toàn bộ báo cáo[cite: 6, 8].
+Chờ khoảng **5 – 15 giây** để hệ thống quét dữ liệu. Sau đó mở **Desktop** và mở file `ComputerReport_<TÊN-MÁY>_<THỜI-GIAN>.html` bằng trình duyệt web bất kỳ để xem toàn bộ báo cáo.
 
 ---
 
 ## ⚠️ Lưu Ý Quan Trọng
-- **Cơ chế tự động xóa:** Hai file `infor.bat` và `report.ps1` sẽ tự động xóa khỏi thư mục chạy sau khi hoàn tất (giữ nguyên file báo cáo `.html` trên Desktop)[cite: 7, 8]. Hãy lưu trữ bản gốc ở nơi khác (như USB) nếu cần dùng lại trên máy khác.
+- **Cơ chế tự động xóa:** Hai file `infor.bat` và `report.ps1` sẽ tự động xóa khỏi thư mục chạy sau khi hoàn tất (giữ nguyên file báo cáo `.html` trên Desktop). Hãy lưu trữ bản gốc ở nơi khác (như USB) nếu cần dùng lại trên máy khác.
 - **Cảnh báo Windows Defender:** Trình diệt virus có thể nhận diện nhầm (False Positive) do hành vi chạy lệnh PowerShell đọc thông tin hệ thống, lấy mật khẩu WiFi và tự xóa file. Vui lòng chọn **Allow on device** nếu bị chặn.
-- **Quyền truy cập vị trí & WiFi:** Cần quyền Administrator để lấy mật khẩu WiFi đang kết nối và bật dịch vụ Location[cite: 7, 8]. Nếu máy không có GPS/WiFi, tọa độ sẽ fallback sang định vị theo IP khi có kết nối mạng[cite: 6, 8].
+- **Quyền truy cập vị trí & WiFi:** Cần quyền Administrator để lấy mật khẩu WiFi đang kết nối và bật dịch vụ Location. Nếu máy không có GPS/WiFi, tọa độ sẽ fallback sang định vị theo IP khi có kết nối mạng.
 
 ---
 
