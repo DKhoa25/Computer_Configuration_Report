@@ -11,7 +11,7 @@
 ---
 
 ## 📌 Liên Kết Nhanh
-👉 **[BẤM VÀO ĐÂY ĐỂ XEM HƯỚNG DẪN SỬ DỤNG (CÓ HÌNH ẢNH & MÀU SẮC)](https://DKhoa25.github.io/Computer_Configuration_Report/)**
+👉 **[BẤM VÀO ĐÂY ĐỂ XEM HƯỚNG DẪN SỬ DỤNG](https://DKhoa25.github.io/Computer_Configuration_Report/)**
 
 ---
 
