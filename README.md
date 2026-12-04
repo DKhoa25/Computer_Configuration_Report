@@ -50,10 +50,10 @@ set "GMAIL_APP_PASSWORD=abcd efgh ijkl mnop"
 set "MAIL_TO=your_email@gmail.com"
 
 <div align="center">
-Bước 2: Chạy Tool
+### Bước 2: Chạy Tool
 
 Nhấp đúp chuột vào infor.bat -> Chọn Yes khi Windows hỏi quyền Admin.
-Bước 3: Nhận Báo Cáo
+### Bước 3: Nhận Báo Cáo
 
 Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.
 ⚠️ Lưu Ý Quan Trọng
@@ -64,7 +64,7 @@ Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.
 
     Vị trí: Để lấy được GPS, bạn cần bật Location trong Cài đặt Windows (Settings > Privacy & security > Location).
 
-☕ Ủng Hộ Tác Giả (Donate)
+### ☕ Ủng Hộ Tác Giả (Donate)
 
 Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một ly cà phê, bạn có thể ủng hộ qua các kênh sau:
 
@@ -73,9 +73,9 @@ https://img.shields.io/badge/Techcombank-0933666682-0066cc?style=for-the-badge&l
 https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&logoColor=white
 
 (Bạn có thể quét mã QR Momo/Ngân hàng trong phần Wiki hoặc Releases của dự án).
-📬 Liên Hệ & Bản Quyền
+### 📬 Liên Hệ & Bản Quyền
 
-👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
+### 👨‍💻 Tác Giả: Khoa Phan (DKhoa78)
 
     Telegram: @DKhoa78 (Hỗ trợ & Báo lỗi)
 
@@ -83,7 +83,7 @@ https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&
 
     GitHub: @DKhoa25
 
-📄 Bản Quyền (Copyright):
+### 📄 Bản Quyền (Copyright):
 © 2026 Khoa Phan (DKhoa78). All rights reserved.
 Dự án được phân phối dưới giấy phép MIT License. Xem file LICENSE để biết thêm chi tiết.
 Chờ 10-15 giây. Mở Telegram/Email để nhận file báo cáo .html.</div>
