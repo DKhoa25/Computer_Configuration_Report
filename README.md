@@ -76,4 +76,4 @@ Nếu bạn thấy công cụ này hữu ích và muốn mời tác giả một 
 ### 📄 Bản Quyền (Copyright)
 © 2026 Khoa Phan (DKhoa78). All rights reserved.
 
-Dự án được phân phối dưới giấy phép **MIT License**. Xem chi tiết tại file `LICENSE`.
+Dự án được phân phối dưới giấy phép **MIT License**. Xem chi tiết tại file `LICENSE`...
