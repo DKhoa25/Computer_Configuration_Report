@@ -50,8 +50,7 @@ rem --- Gmail (Tùy chọn) ---
 set "GMAIL_USER=your_email@gmail.com"
 set "GMAIL_APP_PASSWORD=abcd efgh ijkl mnop"
 set "MAIL_TO=your_email@gmail.com"
-### Bước 2: Khởi chạy công cụ
-Nhấp đúp chuột vào file `infor.bat` ➔ Chọn **Yes** khi hộp thoại Windows UAC yêu cầu quyền **Administrator**.
+```
 
 🚀 Bước 2: Khởi chạy công cụ
 
