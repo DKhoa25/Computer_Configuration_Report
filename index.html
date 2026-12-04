@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Khoa Phan (DKhoa78)">
+<title>Hướng Dẫn Sử Dụng - Computer Report Tool</title>
+<style>
+  :root{
+    --bg:#f1f5f9; --card:#ffffff; --ink:#0f172a; --muted:#64748b;
+    --line:#e2e8f0; --brand:#2563eb; --brand2:#7c3aed;
+    --grad:linear-gradient(135deg,#2563eb 0%,#7c3aed 100%);
+    --shadow:0 4px 6px -1px rgba(0,0,0,.05), 0 2px 4px -2px rgba(0,0,0,.05);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:30px 20px 60px; color:var(--ink);
+    font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+    background:var(--bg); min-height:100vh; font-size:15px; line-height:1.6;
+  }
+  .wrap{max-width:900px;margin:0 auto}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--grad); color:#fff; border-radius:16px;
+    padding:32px 36px; box-shadow:0 10px 25px -5px rgba(37,99,235,.4);
+    margin-bottom:24px; position:relative; overflow:hidden;
+  }
+  .hero::before{
+    content:''; position:absolute; right:-20px; top:-20px; width:200px; height:200px;
+    background:rgba(255,255,255,0.1); border-radius:50%;
+  }
+  .hero h1{margin:0 0 10px; font-size:28px; letter-spacing:-0.5px}
+  .hero p{margin:0; font-size:16px; opacity:0.9}
+  .hero .author{margin-top:15px; font-size:14px; opacity:0.8; display:flex; gap:15px; align-items:center}
+
+  /* ---------- CARDS ---------- */
+  .card{
+    background:var(--card); border-radius:12px; box-shadow:var(--shadow);
+    border:1px solid var(--line); margin-bottom:24px; overflow:hidden;
+  }
+  .card-head{
+    padding:16px 24px; background:#f8fafc; border-bottom:1px solid var(--line);
+    font-size:18px; font-weight:700; color:var(--ink); display:flex; align-items:center; gap:10px;
+  }
+  .card-body{padding:24px}
+
+  /* ---------- TYPOGRAPHY ---------- */
+  h3{font-size:16px; color:var(--brand); margin:24px 0 12px; display:flex; align-items:center; gap:8px}
+  h3:first-child{margin-top:0}
+  p{margin:0 0 12px}
+  ul, ol{margin:0 0 16px; padding-left:24px}
+  li{margin-bottom:8px}
+  code{
+    background:#f1f5f9; padding:2px 6px; border-radius:4px; font-family:Consolas,monospace;
+    font-size:14px; color:#cf222e; border:1px solid #e2e8f0;
+  }
+  pre{
+    background:#0f172a; color:#e2e8f0; padding:16px; border-radius:8px;
+    overflow-x:auto; font-family:Consolas,monospace; font-size:14px; margin:0 0 16px;
+  }
+  pre code{background:none; color:inherit; padding:0; border:none}
+
+  /* ---------- WARN / INFO BOXES ---------- */
+  .box{padding:16px; border-radius:8px; margin-bottom:16px; border-left:4px solid;}
+  .box.warn{background:#fffbeb; border-color:#f59e0b; color:#92400e}
+  .box.info{background:#eff6ff; border-color:#3b82f6; color:#1e40af}
+  .box.ok{background:#f0fdf4; border-color:#22c55e; color:#166534}
+  .box strong{display:block; margin-bottom:6px; font-size:15px}
+
+  /* ---------- BADGES ---------- */
+  .badge{display:inline-block; padding:2px 8px; border-radius:6px; font-size:12px; font-weight:700; margin-right:4px}
+  .badge.blue{background:#dbeafe; color:#1e40af}
+  .badge.green{background:#dcfce7; color:#166534}
+  .badge.red{background:#fee2e2; color:#991b1b}
+
+  /* ---------- FOOTER ---------- */
+  .footer{text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px}
+  .footer a{color:var(--brand); text-decoration:none; font-weight:600}
+  .footer a:hover{text-decoration:underline}
+  .heart{color:#ef4444}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>📄 Hướng Dẫn Sử Dụng Tool Báo Cáo Máy Tính</h1>
+    <p>Công cụ tự động thu thập cấu hình phần cứng, phần mềm và gửi báo cáo qua Telegram / Gmail.</p>
+    <div class="author">
+      <span>👨‍💻 Tác giả: <b>Khoa Phan (DKhoa78)</b></span>
+      <span>📬 Telegram: <b>@DKhoa78</b></span>
+    </div>
+  </div>
+
+  <!-- PHẦN 1: GIỚI THIỆU -->
+  <div class="card">
+    <div class="card-head">🌟 Giới thiệu chung</div>
+    <div class="card-body">
+      <p>Bộ script này bao gồm <b>2 file</b> hoạt động song song:</p>
+      <ul>
+        <li><code>infor.bat</code>: File khởi chạy chính (tự động xin quyền Admin, gửi dữ liệu).</li>
+        <li><code>report.ps1</code>: File PowerShell chịu trách nhiệm thu thập dữ liệu và tạo file báo cáo <code>.html</code>.</li>
+      </ul>
+      <div class="box info">
+        <strong>💡 Tính năng nổi bật:</strong>
+        Tự động lấy thông tin CPU, RAM, Ổ cứng, GPU, Mạng, WiFi (kèm mật khẩu), Vị trí GPS và danh sách phần mềm đã cài đặt. Dữ liệu được xuất ra một file HTML đẹp mắt và gửi qua Telegram/Gmail.
+      </div>
+    </div>
+  </div>
+
+  <!-- PHẦN 2: CHUẨN BỊ -->
+  <div class="card">
+    <div class="card-head">⚙️ Chuẩn bị trước khi chạy</div>
+    <div class="card-body">
+      <h3>1. Cấu hình thông tin gửi đi (Trong file <code>infor.bat</code>)</h3>
+      <p>Mở file <code>infor.bat</code> bằng Notepad và điền thông tin của bạn vào phần đầu:</p>
+      <pre><code>rem --- Telegram Bot ---
+set "TG_BOT_TOKEN=your_bot_token_here"
+set "TG_CHAT_ID=your_chat_id_here"
+
+rem --- Gmail (Tùy chọn) ---
+set "GMAIL_USER=your_email@gmail.com"
+set "GMAIL_APP_PASSWORD=abcd efgh ijkl mnop"
+set "MAIL_TO=your_email@gmail.com"</code></pre>
+      
+      <h3>2. Yêu cầu hệ thống</h3>
+      <ul>
+        <li><span class="badge blue">Windows 10 / 11</span></li>
+        <li><span class="badge green">Đã bật quyền Location</span> (để lấy tọa độ GPS)</li>
+        <li><span class="badge red">Có kết nối Internet</span> (để gửi Telegram/Gmail)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PHẦN 3: CÁCH CHẠY -->
+  <div class="card">
+    <div class="card-head">🚀 Cách chạy Tool</div>
+    <div class="card-body">
+      <ol>
+        <li>Đảm bảo 2 file <code>infor.bat</code> và <code>report.ps1</code> nằm <b>cùng một thư mục</b>.</li>
+        <li>Nhấp đúp chuột (Double-click) vào file <code>infor.bat</code>.</li>
+        <li>Cửa sổ màu xanh (CMD) sẽ hiện lên và tự động yêu cầu quyền Administrator. Bấm <b>Yes</b>.</li>
+        <li>Chờ khoảng 5 - 15 giây để tool thu thập dữ liệu và gửi đi.</li>
+        <li>Mở Telegram hoặc Email để nhận file báo cáo <code>.html</code>.</li>
+      </ol>
+      <div class="box warn">
+        <strong>⚠️ Lưu ý quan trọng:</strong>
+        Sau khi chạy xong, file <code>infor.bat</code> và <code>report.ps1</code> sẽ <b>tự động tự hủy (Self-delete)</b> để đảm bảo an toàn, tránh bị phần mềm diệt virus phát hiện. Nếu muốn chạy lại, bạn cần copy lại 2 file này vào máy.
+      </div>
+    </div>
+  </div>
+
+  <!-- PHẦN 4: CÁC LỖI THƯỜNG GẶP -->
+  <div class="card">
+    <div class="card-head">🛠️ Xử lý sự cố</div>
+    <div class="card-body">
+      <h3>❌ Không nhận được file báo cáo</h3>
+      <ul>
+        <li>Kiểm tra lại <code>TG_BOT_TOKEN</code> và <code>TG_CHAT_ID</code> đã điền đúng chưa.</li>
+        <li>Đảm bảo bạn đã bấm <code>/start</code> với Bot Telegram trước khi chạy tool.</li>
+        <li>Nếu dùng Gmail, hãy chắc chắn bạn đã tạo <b>Mật khẩu ứng dụng (App Password)</b> 16 ký tự, không dùng mật khẩu Gmail thường.</li>
+      </ul>
+
+      <h3>❌ Không lấy được vị trí / WiFi</h3>
+      <ul>
+        <li>Vào <b>Cài đặt (Settings) -> Quyền riêng tư (Privacy) -> Vị trí (Location)</b> và bật nó lên.</li>
+        <li>Đối với WiFi, tool cần quyền Admin. Hãy chắc chắn bạn đã bấm "Yes" ở bước xin quyền.</li>
+      </ul>
+
+      <h3>❌ Bị Windows Defender chặn</h3>
+      <p>Do tính năng tự hủy file và đọc thông tin hệ thống, Windows Defender có thể nhận diện nhầm là Virus (False Positive). Bạn cần vào <b>Windows Security</b> và chọn <b>Allow on device</b> (Cho phép) nếu bị cảnh báo.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>Report generated automatically by <b>DKhoa78</b> &nbsp;|&nbsp; <span class="heart">♥</span> 2026</p>
+    <p>Liên hệ tác giả: <a href="https://t.me/DKhoa78" target="_blank">Telegram @DKhoa78</a></p>
+    <p style="font-size:12px; margin-top:10px;">Copyright &copy; 2026 Khoa Phan (DKhoa78). All rights reserved.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
